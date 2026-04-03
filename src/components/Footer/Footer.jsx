@@ -158,7 +158,7 @@ const Footer = () => {
             trigger=".footer-heading"
             animateOnScroll
           >
-            <p className="sm">Built by Codegrid</p>
+            <p className="sm">Built by H.Pramod</p>
           </Copy>
         </div>
       </div>
